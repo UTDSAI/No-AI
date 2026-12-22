@@ -1,4 +1,4 @@
-body {
+body,a {
      background-image:linear-gradient(violet,purple);
      min-height:100vh;
      font-family:sans-serif;
